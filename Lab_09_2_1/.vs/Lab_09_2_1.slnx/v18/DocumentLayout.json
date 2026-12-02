@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\st\\AP\\09\\Lab_09_2_1\\Lab_09_2_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E492DD5-134C-9483-A1EE-C9DABA804943}|..\\UnitTest1\\UnitTest1.vcxproj|C:\\st\\AP\\09\\Lab_09_2_1\\UnitTest1\\UnitTest1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48062DF6-A1C1-411A-A583-75E1E47EEAC4}|Lab_09_2_1.vcxproj|C:\\st\\AP\\09\\Lab_09_2_1\\Lab_09_2_1\\Lab_09_2_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48062DF6-A1C1-411A-A583-75E1E47EEAC4}|Lab_09_2_1.vcxproj|solutionrelative:Lab_09_2_1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48062DF6-A1C1-411A-A583-75E1E47EEAC4}|Lab_09_2_1.vcxproj|C:\\st\\AP\\09\\Lab_09_2_1\\Lab_09_2_1\\macros.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{48062DF6-A1C1-411A-A583-75E1E47EEAC4}|Lab_09_2_1.vcxproj|solutionrelative:macros.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cpp",
+              "DocumentMoniker": "C:\\st\\AP\\09\\Lab_09_2_1\\UnitTest1\\UnitTest1.cpp",
+              "RelativeDocumentMoniker": "..\\UnitTest1\\UnitTest1.cpp",
+              "ToolTip": "C:\\st\\AP\\09\\Lab_09_2_1\\UnitTest1\\UnitTest1.cpp",
+              "RelativeToolTip": "..\\UnitTest1\\UnitTest1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T19:45:13.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "macros.h",
+              "DocumentMoniker": "C:\\st\\AP\\09\\Lab_09_2_1\\Lab_09_2_1\\macros.h",
+              "RelativeDocumentMoniker": "macros.h",
+              "ToolTip": "C:\\st\\AP\\09\\Lab_09_2_1\\Lab_09_2_1\\macros.h",
+              "RelativeToolTip": "macros.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-02T19:44:12.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Lab_09_2_1.cpp",
+              "DocumentMoniker": "C:\\st\\AP\\09\\Lab_09_2_1\\Lab_09_2_1\\Lab_09_2_1.cpp",
+              "RelativeDocumentMoniker": "Lab_09_2_1.cpp",
+              "ToolTip": "C:\\st\\AP\\09\\Lab_09_2_1\\Lab_09_2_1\\Lab_09_2_1.cpp",
+              "RelativeToolTip": "Lab_09_2_1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T19:42:44.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
